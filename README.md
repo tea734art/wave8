@@ -1,0 +1,2 @@
+# wave8
+Hacktiv8_Maju_Bareng_AI_for_Developers_Wave8_Oct2025
